@@ -4,7 +4,7 @@ Registro breve: fecha, decisión, alternativas y motivo. / Short log: date, deci
 
 ## 2026-12-08 · Stack
 
-**Decisión / Decision:** web a medida con TypeScript, Next.js (App Router), Tailwind, PostgreSQL en Supabase, Drizzle ORM, login Google limitado al dominio del Colegio y despliegue en Vercel. Sujeto a revisión del equipo. / Custom web app with TypeScript, Next.js (App Router), Tailwind, Supabase PostgreSQL, Drizzle ORM, Google sign-in limited to the College domain, deployed on Vercel. Subject to team review.
+**Decisión / Decision:** web a medida con TypeScript, Next.js (App Router), Tailwind, PostgreSQL en Supabase, Drizzle ORM, login Google limitado al dominio del Colegio y despliegue en Vercel. Decisión firme: desarrolla Ean Davila con Claude Code. / Custom web app with TypeScript, Next.js (App Router), Tailwind, Supabase PostgreSQL, Drizzle ORM, Google sign-in limited to the College domain, deployed on Vercel. Final decision: built by Ean Davila with Claude Code.
 
 **Alternativas / Alternatives:** AppSheet sobre Google Workspace; CRM comercial (HubSpot, Zoho). / AppSheet on Google Workspace; commercial CRM (HubSpot, Zoho).
 

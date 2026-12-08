@@ -51,3 +51,6 @@ dist/
 build/
 .venv/
 __pycache__/
+.next/
+next-env.d.ts
+*.tsbuildinfo

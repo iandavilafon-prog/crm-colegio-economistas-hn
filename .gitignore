@@ -1,0 +1,53 @@
+# Datos reales: nunca al repo / Real data: never commit
+# shortcut: bloquea toda imagen; permitir logos con !ruta cuando existan
+privado/
+Datos_SIG*
+*SIG*.zip
+*.zip
+*.csv
+*.xlsx
+*.xls
+*.xlsm
+*.ods
+*.accdb
+*.mdb
+*.sql
+*.bak
+*.dump
+*.db
+*.sqlite*
+*diccionario*
+*Diccionario*
+*captura*
+*Captura*
+*screenshot*
+*.png
+*.jpg
+*.jpeg
+*anydesk*
+*AnyDesk*
+
+# Secretos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credencial*
+*password*
+*secrets*
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.claude/settings.local.json
+
+# Dependencias y builds
+node_modules/
+dist/
+build/
+.venv/
+__pycache__/

@@ -10,6 +10,8 @@ Autor / Author: Ean Davila
 
 ## Código / Code
 
+- Se desarrolla en VS Code con Claude Code y las skills `ponytail` (código mínimo) y `grill me` (cuestionar el diseño antes de codificar). Estas reglas aplican igual sin ellas. / Built in VS Code with Claude Code and the `ponytail` (minimal code) and `grill me` (challenge the design before coding) skills. These rules apply without them too.
+
 - Mínimo y compacto: lo más simple que resuelva el caso completo. / Minimal and compact: the simplest thing that fully solves the case.
 - Sin abstracciones ni opciones "para después". / No abstractions or "for later" options.
 - Comentarios solo para el porqué que el código no muestra. / Comments only for the why the code cannot show.

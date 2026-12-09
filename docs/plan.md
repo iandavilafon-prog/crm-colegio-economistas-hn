@@ -62,7 +62,7 @@ Todas las hojas tienen clave interna `UNIQUEID()` y columnas `Creado por`, `Crea
 
 **POC en dos ambientes / POC in two environments:** 14–19 dic en un ambiente de desarrollo con datos ficticios; después de las compuertas 1 y 2, copia al Drive compartido del Colegio con su exportación real. / Dev environment with fictitious data first; after gates 1 and 2, copy to the College shared drive with its real export.
 
-Hasta el CRM en uso: 81 h (97 h con 20 % de margen), semana del 22 feb 2027 o antes. Ritmo: 3 h diarias, lunes a sábado. / Up to CRM in use: 81 h (97 h with 20% margin), week of Feb 22, 2027 or earlier. Pace: 3 h a day, Mon–Sat.
+Hasta el CRM en uso: 88 h (106 h con 20 % de margen) = definición 12 h + Base 15 h + POC 12 h + MVP 49 h; semana del 22 feb 2027 o antes. Ritmo: 3 h diarias, lunes a sábado. / Up to CRM in use: 88 h (106 h with 20% margin) = definition 12 h + Foundation 15 h + POC 12 h + MVP 49 h; week of Feb 22, 2027 or earlier. Pace: 3 h a day, Mon–Sat.
 
 ## Compuertas / Gates
 

@@ -6,7 +6,7 @@ Autor / Author: Ean Davila
 
 - CRM desde cero: nueva imagen y funcionamiento. No copiar pantallas, flujos ni modelo del sistema anterior. / Built from scratch: new look and workflow. Do not copy screens, flows or data model from the old system.
 - Mejora sustancial, fácil de implementar, mantenible y escalable: otro equipo debe poder tomarlo sin ayuda. / A substantial improvement, easy to deploy, maintainable and scalable: another team must be able to take it over unaided.
-- Stack por decidir (preferencia web). No elegir framework sin una decisión registrada en `docs/decisiones.md`. / Stack not decided (web preferred). No framework without a decision recorded in `docs/decisiones.md`.
+- Stack: CRM en AppSheet sobre Google Sheets (Workspace del Colegio); sistema contable aparte, stack por definir. Cambios se registran en `docs/decisiones.md`. / Stack: CRM on AppSheet over Google Sheets (College Workspace); separate accounting system, stack to be decided. Changes are recorded in `docs/decisiones.md`.
 
 ## Código / Code
 

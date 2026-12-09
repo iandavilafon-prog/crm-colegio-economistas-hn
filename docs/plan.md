@@ -51,6 +51,8 @@ Todas las hojas tienen clave interna `UNIQUEID()` y columnas `Creado por`, `Crea
 
 | Etapa / Stage | Contenido / Content | Horas / Hours | Fechas / Dates |
 |---|---|---|---|
+| Definición / Definition | Alcance, historias, decisiones y este plan / Scope, stories, decisions and this plan | 12 h | por definir / TBD |
+| Base / Foundation | Correo del dominio y migración del Gmail (G1, G2), fuera de la app / Domain email and Gmail migration, outside the app | 15 h | por definir / TBD |
 | POC | Hojas y catálogos mínimos, carga de exportación real, A1, E1 con Administración e Inscripción, B2 mínimo (pago con foto y solvencia en la ficha), demo / Sheets and minimal catalogs, real export load, A1, E1 with two roles, minimal B2, demo | 12 h | 14–26 dic |
 | MVP M1 | Agremiados, beneficiarios, estados y catálogos (A2, A3, A4, E2); roles Capítulo y Tesorería / Members, beneficiaries, statuses, catalogs; remaining roles | 12 h | 28 dic–9 ene |
 | MVP M2 | Resto de B2: reversión y aviso de duplicados / Rest of B2: reversal and duplicate warning | 4 h | 4–9 ene |
